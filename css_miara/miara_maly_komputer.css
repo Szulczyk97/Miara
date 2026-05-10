@@ -1,0 +1,91 @@
+:root{
+	--wysrodkowanie: center;
+	--automat: auto;
+	--margines: 25px auto 10px auto;
+	--rodzina1: new times roman;
+	--styl: italic;
+	--rodzina2: arial;
+}
+
+body{
+	background-image: url("../obrazki_miara/tapeta_miara.webp");
+	text-align: var(--wysrodkowanie);
+}
+
+#kontener{
+	width: 90%;
+	margin: var(--automat);
+}
+
+#naglowek{
+	margin: var(--margines);
+	font-family: var(--rodzina1);
+	font-style: var(--styl);
+	font-size: 42px;
+}
+
+#dzialanie{
+	margin: var(--margines);
+}
+
+input[type="number"]{
+	width: 130px;
+	height: 50px;
+	font-size: 26px;
+	font-family: var(--rodzina2);
+	text-align: var(--wysrodkowanie);
+	border-radius: 6px;
+	background-color: white;
+}
+
+#blad{
+	font-size: 19px;
+	vertical-align: top;
+	font-weight: bold;
+	font-family: var(--rodzina2);
+	color: red;
+}
+
+#przelicz{
+	width: 150px;
+	height: 60px;
+	margin: var(--margines);
+	padding: 5px 15px 5px 15px;
+	font-size: 28px;
+	font-family: var(--rodzina1);
+	border-radius: 25% 25% 25% 25%;
+	background-color: #87CEEB;
+	cursor: pointer;
+}
+
+#wynik{
+	display: none;
+	overflow-x: auto;
+}
+
+table{
+	margin: var(--automat);
+	font-size: 20px;
+	font-family: var(--rodzina2);
+	border-collapse: collapse;
+}
+
+table, th, tr, td{
+	border: 3px solid black;
+}
+
+th{
+	background-color: rgba(153, 255, 102, 0.8);
+}
+
+.dodaj:hover{
+	background-color: rgba(255, 255, 0, 0.7);
+}
+
+#stopka{
+	margin: var(--margines);
+	font-family: var(--rodzina1);
+	font-style: var(--styl);
+	font-size: 18px;
+	text-shadow: 0.5px 0.5px 1px black;
+}

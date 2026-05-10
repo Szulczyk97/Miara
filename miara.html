@@ -1,0 +1,55 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+			<meta name="description" content="Projekt Miara - program pozwalający przeliczać długości."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-2/miara"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 2"/>
+      		<meta property="og:description" content="Program Przeliczający Długości"/>
+      		<meta property="og:image" content="../favicon-512x512.webp"/>
+
+			<title>Program Przeliczający Długości</title>
+			<link rel="stylesheet" media="(width >= 1350px)" href="./css_miara/miara_domyslne.css"/>
+			<link rel="stylesheet" media="(1000px <= width < 1350px)" href="./css_miara/miara_maly_komputer.css"/>
+			<link rel="stylesheet" media="(640px <= width < 1000px)" href="./css_miara/miara_tablet.css"/>
+			<link rel="stylesheet" media="(width < 640px)" href="./css_miara/miara_telefon.css"/>
+			<link rel="apple-touch-icon" sizes="180x180" href="../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../favicon.ico"/>
+			<script type="text/javascript" src="./skrypty_miara/miara.js" defer></script>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek">Przelicznik długości</div>
+					<div id="dzialanie">
+						<input id="wartosc" type="number" step="0.01" min="0.01" max="100000000" placeholder="100" autocomplete="off"/><br/>
+						<span id="blad"></span><br/>
+						<input id="przelicz" type="button" value="Przelicz"/>
+					</div>
+					<div id="wynik">
+						<table cellpadding="8">
+							<thead>
+								<tr><th>Podany rozmiar</th><th>Na mile</th><th>Na kilometry</th><th>Na metry</th><th>Na stopy</th><th>Na decymetry</th><th>Na cale</th><th>Na centymetry</th><th>Na milimetry</th></tr>
+							</thead>
+							<tbody>
+								<tr class="dodaj"><td><span class="ile">0</span> mile</td><td>X</td><td><span id="mile_na_km">0</span></td><td><span id="mile_na_metry">0</span></td><td><span id="mile_na_st">0</span></td><td><span id="mile_na_dm">0</span></td><td><span id="mile_na_cal">0</span></td><td><span id="mile_na_cm">0</span></td><td><span id="mile_na_mm">0</span></td></tr>
+								<tr class="dodaj"><td><span class="ile">0</span> kilometry</td><td><span id="km_na_mile">0</span></td><td>X</td><td><span id="km_na_metry">0</span></td><td><span id="km_na_st">0</span></td><td><span id="km_na_dm">0</span></td><td><span id="km_na_cal">0</span></td><td><span id="km_na_cm">0</span></td><td><span id="km_na_mm">0</span></td></tr>
+								<tr class="dodaj"><td><span class="ile">0</span> metry</td><td><span id="metry_na_mile">0</span></td><td><span id="metry_na_km">0</span></td><td>X</td><td><span id="metry_na_st">0</span></td><td><span id="metry_na_dm">0</span></td><td><span id="metry_na_cal">0</span></td><td><span id="metry_na_cm">0</span></td><td><span id="metry_na_mm">0</span></td></tr>
+								<tr class="dodaj"><td><span class="ile">0</span> stopy</td><td><span id="st_na_mile">0</span></td><td><span id="st_na_km">0</span></td><td><span id="st_na_metry">0</span></td><td>X</td><td><span id="st_na_dm">0</span></td><td><span id="st_na_cal">0</span></td><td><span id="st_na_cm">0</span></td><td><span id="st_na_mm">0</span></td></tr>
+								<tr class="dodaj"><td><span class="ile">0</span> decymetry</td><td><span id="dm_na_mile">0</span></td><td><span id="dm_na_km">0</span></td><td><span id="dm_na_metry">0</span></td><td><span id="dm_na_st">0</span></td><td>X</td><td><span id="dm_na_cal">0</span></td><td><span id="dm_na_cm">0</span></td><td><span id="dm_na_mm">0</span></td></tr>
+								<tr class="dodaj"><td><span class="ile">0</span> cale</td><td><span id="cal_na_mile">0</span></td><td><span id="cal_na_km">0</span></td><td><span id="cal_na_metry">0</span></td><td><span id="cal_na_st">0</span></td><td><span id="cal_na_dm">0</span></td><td>X</td><td><span id="cal_na_cm">0</span></td><td><span id="cal_na_mm">0</span></td></tr>
+								<tr class="dodaj"><td><span class="ile">0</span> centymetry</td><td><span id="cm_na_mile">0</span></td><td><span id="cm_na_km">0</span></td><td><span id="cm_na_metry">0</span></td><td><span id="cm_na_st">0</span></td><td><span id="cm_na_dm">0</span></td><td><span id="cm_na_cal">0</span></td><td>X</td><td><span id="cm_na_mm">0</span></td></tr>
+								<tr class="dodaj"><td><span class="ile">0</span> milimetry</td><td><span id="mm_na_mile">0</span></td><td><span id="mm_na_km">0</span></td><td><span id="mm_na_metry">0</span></td><td><span id="mm_na_st">0</span></td><td><span id="mm_na_dm">0</span></td><td><span id="mm_na_cal">0</span></td><td><span id="mm_na_cm">0</span></td><td>X</td></tr>
+							</tbody>
+						</table>
+					</div>
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>
